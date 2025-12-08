@@ -1,0 +1,53 @@
+[
+    {
+      "question": "What is the capital of Turkey?",
+      "options": ["A) Ankara", "B) Istanbul", "C) Izmir", "D) Bursa"],
+      "answer": "A"
+    },
+    {
+      "question": "Which language is primarily used for web development?",
+      "options": ["A) Python", "B) HTML", "C) C++", "D) Java"],
+      "answer": "B"
+    },
+    {
+      "question": "What does CPU stand for?",
+      "options": ["A) Central Processing Unit", "B) Computer Personal Unit", "C) Central Programming Unit", "D) Central Print Unit"],
+      "answer": "A"
+    },
+    {
+      "question": "Which of these is a web browser?",
+      "options": ["A) Chrome", "B) Google", "C) Windows", "D) Yahoo"],
+      "answer": "A"
+    },
+    {
+      "question": "Which one is a mammal?",
+      "options": ["A) Shark", "B) Eagle", "C) Whale", "D) Crocodile"],
+      "answer": "C"
+    },
+    {
+      "question": "Which number is a prime number?",
+      "options": ["A) 4", "B) 6", "C) 9", "D) 7"],
+      "answer": "D"
+    },
+    {
+      "question": "In which continent is the Amazon Rainforest located?",
+      "options": ["A) Africa", "B) Asia", "C) South America", "D) Europe"],
+      "answer": "C"
+    },
+    {
+      "question": "What color do you get when you mix red and blue?",
+      "options": ["A) Green", "B) Purple", "C) Orange", "D) Yellow"],
+      "answer": "B"
+    },
+    {
+      "question": "Which company developed the iPhone?",
+      "options": ["A) Google", "B) Apple", "C) Microsoft", "D) Samsung"],
+      "answer": "B"
+    },
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["A) Earth", "B) Mars", "C) Jupiter", "D) Venus"],
+      "answer": "B"
+    }
+  ]
+  
